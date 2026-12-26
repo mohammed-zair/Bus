@@ -46,7 +46,7 @@ export default function Dashboard({
         ))}
         {admin && <Tile index={5} pending />}
       </div>
-      <section className="stack">
+      <section className="stack glass-panel">
         <header>
           <h2>{t("أحدث طلبات العمرة", "Recent requests")}</h2>
           <div className="action-group">

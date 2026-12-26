@@ -26,7 +26,7 @@ export function Tile({
     );
   return (
     <Link to={"/" + k + (pending ? "/membership-requests" : "")}>
-      <section>
+      <section className="glass-panel">
         <header>
           <Icon />
           <b>{q.data?.count ?? (q.isError ? "—" : "…")}</b>

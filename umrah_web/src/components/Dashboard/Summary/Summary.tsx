@@ -16,7 +16,7 @@ export function Summary({ kind }: { kind: "agents" | "contracts" }) {
     ),
     q = useData<Page<Row>>(url(kind), agents ? { status: "pending" } : {});
   return (
-    <section className="dashboard-summary">
+    <section className="dashboard-summary glass-panel">
       <header>
         <h2>
           {agents
